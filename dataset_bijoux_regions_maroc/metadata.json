@@ -1,0 +1,392 @@
+[
+    {
+        "image_name": "souss_001.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_002.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_003.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_004.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_005.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_006.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_007.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_008.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_009.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_010.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_011.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_012.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_013.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_014.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "souss_015.png",
+        "region": "Souss",
+        "type_bijou": "Bijou Berbère",
+        "materiaux": "Argent, Émail, Ambre, Corail"
+    },
+    {
+        "image_name": "rif_001.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "rif_002.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "rif_003.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "rif_004.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "rif_005.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "rif_006.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "rif_007.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "rif_008.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "rif_009.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "rif_010.png",
+        "region": "Rif",
+        "type_bijou": "Bijou Andalou-Rifain",
+        "materiaux": "Argent, Or, Motifs Floraux"
+    },
+    {
+        "image_name": "fes_001.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "fes_002.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "fes_003.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "fes_004.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "fes_005.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "fes_006.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "fes_007.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "fes_008.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "fes_009.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "fes_010.png",
+        "region": "Fès",
+        "type_bijou": "Bijou Citadin",
+        "materiaux": "Or 18k/21k, Émeraudes, Rubis, Perles"
+    },
+    {
+        "image_name": "sahara_001.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "sahara_002.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "sahara_003.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "sahara_004.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "sahara_005.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "sahara_006.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "sahara_007.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "sahara_008.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "sahara_009.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "sahara_010.png",
+        "region": "Sahara",
+        "type_bijou": "Bijou Nomade",
+        "materiaux": "Argent, Cuir, Ébène"
+    },
+    {
+        "image_name": "moyen_atlas_001.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "moyen_atlas_002.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "moyen_atlas_003.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "moyen_atlas_004.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "moyen_atlas_005.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "moyen_atlas_006.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "moyen_atlas_007.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "moyen_atlas_008.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "moyen_atlas_009.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "moyen_atlas_010.png",
+        "region": "Moyen Atlas",
+        "type_bijou": "Bijou Tribal",
+        "materiaux": "Argent Rustique, Corail, Perles de verre"
+    },
+    {
+        "image_name": "marrakech_haouz_001.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    },
+    {
+        "image_name": "marrakech_haouz_002.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    },
+    {
+        "image_name": "marrakech_haouz_003.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    },
+    {
+        "image_name": "marrakech_haouz_004.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    },
+    {
+        "image_name": "marrakech_haouz_005.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    },
+    {
+        "image_name": "marrakech_haouz_006.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    },
+    {
+        "image_name": "marrakech_haouz_007.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    },
+    {
+        "image_name": "marrakech_haouz_008.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    },
+    {
+        "image_name": "marrakech_haouz_009.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    },
+    {
+        "image_name": "marrakech_haouz_010.png",
+        "region": "Marrakech-Haouz",
+        "type_bijou": "Bijou Festif",
+        "materiaux": "Or, Argent, Pierres Multicolores"
+    }
+]
